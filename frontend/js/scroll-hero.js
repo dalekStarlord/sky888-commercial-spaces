@@ -83,7 +83,7 @@
     window.addEventListener('touchend', function () { touchY = 0; });
 
     window.addEventListener('scroll', function () {
-      if (!expanded && window.scrollY !== 0) window.scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      if (!expanded && window.scrollY !== 0) openNow();
     });
 
     // Keyboard: arrows, Page Up/Down, Space, Home/End work the same way.

@@ -6,6 +6,6 @@
   "workspaces": ["backend"],
   "scripts": {
     "start": "npm --workspace backend start",
-    "test": "npm --workspace backend test && node --test test/split.test.js"
+    "test": "npm --workspace backend test && node --test test/split.test.js test/scroll-hero.test.js"
   }
 }
