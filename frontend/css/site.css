@@ -259,7 +259,6 @@ a.card:hover .card__cta { color: var(--accent); }
   .topbar__inner { gap: 8px 12px; }
   .brand__logo { width: 44px; height: 44px; }
   .brand__tag { font-size: 10px; letter-spacing: .12em; }
-  .admin-link { min-height: 42px; padding: 0 12px; font-size: 13px; }
   .nav { gap: 0; justify-content: center; }
   .nav a { padding: 10px 8px; }
   .shero { padding-top: 32px; }
@@ -274,7 +273,6 @@ a.card:hover .card__cta { color: var(--accent); }
 =======
 >>>>>>> upstream/gab:frontend/css/site.css
   .cards, .features, .info, .field-row { grid-template-columns: minmax(0, 1fr); }
-  .admin-link { padding: 0 16px; }
   .form-card { padding: 24px 20px 26px; }
   .stats > div { padding: 0 28px; }
 }
