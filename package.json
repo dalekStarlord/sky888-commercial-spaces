@@ -3,24 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "license": "UNLICENSED",
-  "workspaces": [
-    "backend"
-  ],
+  "workspaces": ["backend"],
   "scripts": {
-<<<<<<< HEAD
-    "start": "node server.js",
-    "test": "node --test test/app.test.js",
-    "create-admin": "node scripts/create-admin.js"
-  },
-  "dependencies": {
-    "dotenv": "^18.0.10",
-    "express": "^4.22.3",
-    "helmet": "^8.3.0",
-    "multer": "^2.5.0",
-    "pg": "^8.23.1"
-=======
     "start": "npm --workspace backend start",
     "test": "npm --workspace backend test && node --test test/split.test.js"
->>>>>>> upstream/gab
   }
 }
