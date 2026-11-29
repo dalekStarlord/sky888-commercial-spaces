@@ -1,0 +1,55 @@
+<style>
+  .layout-options { display: grid; gap: 20px; }
+  .layout-option { cursor: pointer; border: 1px solid #d5dde9; border-radius: 12px; padding: 18px; background: #fff; }
+  .layout-option h3 { margin: 0 0 6px; }
+  .layout-option p { margin: 0; }
+  .preview { margin: 14px 0; border: 1px solid #d5dde9; background: #f3f6fb; border-radius: 8px; overflow: hidden; }
+  .preview-bar { height: 74px; position: relative; display: flex; align-items: center; padding: 0 7%; background: #e4eaf3; border-bottom: 1px solid #d5dde9; }
+  .preview-brand { display: flex; align-items: center; gap: 10px; white-space: nowrap; }
+  .preview-logo { width: 42px; height: 42px; border-radius: 5px; background: #fff; color: #174c88; display: grid; place-items: center; font-size: 11px; font-weight: 700; }
+  .preview-name { color: #0e2442; font-weight: 700; font-size: 14px; line-height: 1.15; }
+  .preview-tag { color: #5f6f88; text-transform: uppercase; letter-spacing: .12em; font-size: 8px; }
+  .preview-nav { position: absolute; left: 50%; transform: translateX(-50%); display: flex; gap: 28px; color: #0e2442; font-size: 12px; white-space: nowrap; }
+  .preview-content { height: 100px; display: grid; place-items: center; color: #5f6f88; font-size: 12px; }
+  .option-note { color: #5f6f88; font-size: 13px; }
+  @media (max-width: 600px) {
+    .preview-bar { height: auto; min-height: 68px; flex-wrap: wrap; gap: 8px; padding: 10px 14px; }
+    .preview-nav { position: static; transform: none; width: 100%; justify-content: center; gap: 18px; }
+    .preview-logo { width: 34px; height: 34px; }
+  }
+</style>
+
+<h2>Which header spacing feels right?</h2>
+<p class="subtitle">Both keep the header pinned while scrolling and center the three navigation links across the page. The only difference is how far the logo and its text move inward from the left.</p>
+
+<div class="layout-options">
+  <div class="layout-option" data-choice="a" onclick="toggleSelect(this)">
+    <h3>A. Small shift right <span class="label">Recommended</span></h3>
+    <div class="preview">
+      <div class="preview-bar">
+        <div class="preview-brand">
+          <div class="preview-logo">888</div>
+          <div><div class="preview-name">SKY888</div><div class="preview-tag">Commercial Spaces</div></div>
+        </div>
+        <nav class="preview-nav"><span>About</span><span>Spaces</span><span>Location</span></nav>
+      </div>
+      <div class="preview-content">Page content scrolls underneath the pinned header</div>
+    </div>
+    <p>A modest inset keeps the logo near the left while separating it from the screen edge.</p>
+  </div>
+  <div class="layout-option" data-choice="b" onclick="toggleSelect(this)">
+    <h3>B. Larger shift right</h3>
+    <div class="preview">
+      <div class="preview-bar">
+        <div class="preview-brand" style="margin-left: 5%">
+          <div class="preview-logo">888</div>
+          <div><div class="preview-name">SKY888</div><div class="preview-tag">Commercial Spaces</div></div>
+        </div>
+        <nav class="preview-nav"><span>About</span><span>Spaces</span><span>Location</span></nav>
+      </div>
+      <div class="preview-content">Page content scrolls underneath the pinned header</div>
+    </div>
+    <p>A more noticeable inset gives the logo group more breathing room but uses extra header space.</p>
+  </div>
+</div>
+<p class="option-note">For narrow screens, the logo stays on its own row and the centered links sit beneath it.</p>

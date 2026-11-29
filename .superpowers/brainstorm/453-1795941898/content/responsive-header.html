@@ -1,0 +1,88 @@
+<style>
+  .header-options { display: grid; gap: 20px; }
+  .header-option { cursor: pointer; border: 1px solid #d5dde9; border-radius: 12px; padding: 18px; background: #fff; }
+  .header-option h3 { margin: 0 0 6px; }
+  .header-option > p { margin: 0; }
+  .previews { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 12px; margin: 14px 0; align-items: start; }
+  .preview { border: 1px solid #d5dde9; background: #f3f6fb; border-radius: 8px; overflow: hidden; }
+  .preview-label { color: #5f6f88; text-transform: uppercase; letter-spacing: .1em; font-size: 9px; padding: 8px 10px 0; }
+  .preview-bar { height: 66px; position: relative; display: flex; align-items: center; padding: 0 16px; background: #e4eaf3; border-bottom: 1px solid #d5dde9; }
+  .preview-brand { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
+  .preview-logo { width: 38px; height: 38px; border-radius: 4px; background: #fff; color: #174c88; display: grid; place-items: center; font-size: 10px; font-weight: 700; }
+  .preview-name { color: #0e2442; font-weight: 700; font-size: 12px; line-height: 1.15; }
+  .preview-tag { color: #5f6f88; text-transform: uppercase; letter-spacing: .1em; font-size: 7px; }
+  .preview-nav { position: absolute; left: 50%; transform: translateX(-50%); display: flex; gap: 20px; color: #0e2442; font-size: 11px; white-space: nowrap; }
+  .preview-content { height: 45px; display: grid; place-items: center; color: #5f6f88; font-size: 10px; }
+  .phone { width: 100%; }
+  .phone .preview-bar { height: auto; min-height: 66px; flex-wrap: wrap; gap: 8px; padding: 10px; }
+  .phone .preview-brand { width: 100%; }
+  .phone .preview-nav { position: static; transform: none; width: 100%; justify-content: center; gap: 22px; font-size: 10px; }
+  .phone.compact .preview-bar { flex-wrap: nowrap; gap: 5px; padding: 8px; }
+  .phone.compact .preview-brand { width: auto; gap: 5px; }
+  .phone.compact .preview-logo { width: 28px; height: 28px; font-size: 8px; }
+  .phone.compact .preview-name { font-size: 9px; }
+  .phone.compact .preview-tag { font-size: 5px; }
+  .phone.compact .preview-nav { position: absolute; left: auto; right: 7px; transform: none; width: auto; gap: 7px; font-size: 8px; }
+  @media (max-width: 700px) {
+    .previews { grid-template-columns: 1fr; }
+    .phone { max-width: 260px; }
+  }
+</style>
+
+<h2>Desktop and phone header</h2>
+<p class="subtitle">The logo stays at the far left; About, Spaces, and Location stay centered. On a phone, should the links move to their own centered row or stay compressed beside the logo?</p>
+
+<div class="header-options">
+  <div class="header-option" data-choice="a" onclick="toggleSelect(this)">
+    <h3>A. Centered second row on phones <span class="label">Recommended</span></h3>
+    <div class="previews">
+      <div>
+        <div class="preview-label">Desktop</div>
+        <div class="preview">
+          <div class="preview-bar">
+            <div class="preview-brand"><div class="preview-logo">888</div><div><div class="preview-name">SKY888</div><div class="preview-tag">Commercial Spaces</div></div></div>
+            <nav class="preview-nav"><span>About</span><span>Spaces</span><span>Location</span></nav>
+          </div>
+          <div class="preview-content">Page content below</div>
+        </div>
+      </div>
+      <div>
+        <div class="preview-label">Phone</div>
+        <div class="preview phone">
+          <div class="preview-bar">
+            <div class="preview-brand"><div class="preview-logo">888</div><div><div class="preview-name">SKY888</div><div class="preview-tag">Commercial Spaces</div></div></div>
+            <nav class="preview-nav"><span>About</span><span>Spaces</span><span>Location</span></nav>
+          </div>
+          <div class="preview-content">Page content below</div>
+        </div>
+      </div>
+    </div>
+    <p>All links remain readable and centered; the pinned header becomes two rows on narrow screens.</p>
+  </div>
+  <div class="header-option" data-choice="b" onclick="toggleSelect(this)">
+    <h3>B. Keep everything on one row</h3>
+    <div class="previews">
+      <div>
+        <div class="preview-label">Desktop</div>
+        <div class="preview">
+          <div class="preview-bar">
+            <div class="preview-brand"><div class="preview-logo">888</div><div><div class="preview-name">SKY888</div><div class="preview-tag">Commercial Spaces</div></div></div>
+            <nav class="preview-nav"><span>About</span><span>Spaces</span><span>Location</span></nav>
+          </div>
+          <div class="preview-content">Page content below</div>
+        </div>
+      </div>
+      <div>
+        <div class="preview-label">Phone</div>
+        <div class="preview phone compact">
+          <div class="preview-bar">
+            <div class="preview-brand"><div class="preview-logo">888</div><div><div class="preview-name">SKY888</div><div class="preview-tag">Commercial Spaces</div></div></div>
+            <nav class="preview-nav"><span>About</span><span>Spaces</span><span>Location</span></nav>
+          </div>
+          <div class="preview-content">Page content below</div>
+        </div>
+      </div>
+    </div>
+    <p>Preserves a single row but the brand and navigation need to shrink tightly on small phones.</p>
+  </div>
+</div>
